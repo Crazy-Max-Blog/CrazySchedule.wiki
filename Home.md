@@ -1,7 +1,7 @@
 Welcome to the CrazySchedule wiki!
 
 ## Скачать
-Перейдите по ссылке, скачается файл, разархивируйте его.
+Перейдите по [ссылке](https://github.com/Crazy-Max-Blog/CrazySchedule/archive/refs/heads/main.zip), скачается файл, разархивируйте его.
 
 ## Настройка
 ### Базовые данные
