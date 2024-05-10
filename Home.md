@@ -1,4 +1,4 @@
-Welcome to the CrazySchedule wiki!
+# Welcome to the CrazySchedule wiki!
 
 ## Скачать
 Перейдите по [ссылке](https://github.com/Crazy-Max-Blog/CrazySchedule/archive/refs/heads/main.zip), скачается файл, разархивируйте его.
@@ -9,3 +9,6 @@ Welcome to the CrazySchedule wiki!
 
 ### Расписание
 TODO
+
+## Запуск
+Запустите Фаил bot.py
